@@ -1,1 +1,4 @@
-fef
+- Have question polls list about KU in websit.
+- If polls question use Google form, It can submite new answer again if set to allow it.
+- Can set enable and disable dete.
+- Unlimited number of form.
