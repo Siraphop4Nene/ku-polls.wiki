@@ -3,3 +3,4 @@
 - Can set enable and disable dete.
 - Unlimited number of form.
 - Have function that can conclude percent per choice that visitors choose in each polls 
+- Can search the poll that you want to do.
