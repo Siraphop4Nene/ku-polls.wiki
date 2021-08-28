@@ -2,4 +2,4 @@
 - If polls question use Google form, It can submite new answer again if set to allow it.
 - Can set enable and disable dete.
 - Unlimited number of form.
-- Have funtion that can conclude percent per choice that visitors choose in each polls 
+- Have function that can conclude percent per choice that visitors choose in each polls 
