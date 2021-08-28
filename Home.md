@@ -1,5 +1,5 @@
 ## KU Polls project documentation
 
-- [[Backgrounf]]  
+- [[Background]]  
 - [[Vision Statement]]   
 - [[Requirements]]
