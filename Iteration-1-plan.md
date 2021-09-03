@@ -1,5 +1,5 @@
 ## Goal
-
+A working web application the displays poll question, allows a visitor to select a poll questiom and choose a response from list of choices. Visitor can submit a choice, and a vote is recorded for that choice, and visitor can see number of vote for each choice and can 
 
 
 ## Features
