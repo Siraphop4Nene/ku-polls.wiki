@@ -7,7 +7,7 @@ A working web application the displays poll question, allows a visitor to select
 
 1. Can create question polls and mutiple choices for each polls.
 2. Can set start and estimate time in each polls.
-3. Have vote again buttom to summit other vote.
+3. Have 'vote again' button to summit other vote.
 4. Admin can delete or add question polls or choice.
 5. Can record votes per choice that visitor summit.
 
