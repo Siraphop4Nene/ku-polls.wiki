@@ -12,7 +12,7 @@ A working web application the displays poll question, allows a visitor to select
 5. Can record votes per choice that visitor summit.
 
 ## Acceptance Criteria
-;
+
 1. All features have been implemented and perform as discribe above.
 2. All nevigation link work correctly
 3. Application passes all unit test
