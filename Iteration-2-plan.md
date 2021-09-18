@@ -15,7 +15,7 @@ And improve appearance of voting results page.
 
 1. All features have been implemented and perform as discribe above.
 2. Application passes all unit test
-3. All coded committed to Github on the 'iteration2' branch and merged into 'master' 
+3. All coded committed to Github on the 'iteration2' branch and merged into 'master'  
 4.All nevigation link has improve and work correctly
 
 
